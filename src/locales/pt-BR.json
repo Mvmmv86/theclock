@@ -1,0 +1,147 @@
+{
+  "header": {
+    "nav": {
+      "home": "Home",
+      "about": "Sobre nós",
+      "services": "Serviços",
+      "dmc": "DMC",
+      "contact": "Contato"
+    },
+    "menu": {
+      "close": "Fechar menu",
+      "open": "Abrir menu"
+    }
+  },
+  "hero": {
+    "headline": "Desde que o mundo é o mundo, o homem é obsessivo pelo tempo.",
+    "headlineItalicWord": "homem",
+    "subtitle": "Hoje, o relógio não é só uma instrumento do tempo, é um símbolo de eficiência.",
+    "scrollLabel": "Rolar para próxima seção"
+  },
+  "stats": {
+    "tag": "S O B R E   N Ó S",
+    "stats": {
+      "years": "anos de atuação",
+      "solutions": "soluções sob medida",
+      "management": "gestão de eventos"
+    },
+    "title": "A The Clock é a sincronia perfeita para sua viagem ou evento.",
+    "description1": "Somos a união de profissionais experientes, oferecendo serviços dinâmicos e personalizados para viagens e eventos.",
+    "description2": "Com mais de 15 anos de atuação, planejamos soluções únicas para projetos de diferentes portes, cuidando de cada detalhe para entregar experiências memoráveis e eficientes.",
+    "cta": "Fale com a gente"
+  },
+  "purpose": {
+    "tag": "S O B R E   N Ó S",
+    "title": "Criamos experiências com propósito",
+    "description": "Planejamos e executamos cada projeto com visão estratégica, atenção aos detalhes e foco total na experiência. Nosso propósito é transformar ideias em momentos memoráveis, alinhando eficiência, estética e resultados para marcas e pessoas.",
+    "differentials": [
+      "A atenção a cada detalhe.",
+      "O cuidado e encantamento dos participantes.",
+      "A visibilidade e valorização da marca.",
+      "O atendimento personalizado.",
+      "A otimização de recursos."
+    ]
+  },
+  "services": {
+    "tag": "S E R V I Ç O S",
+    "title": "Momentos que conectam, experiências que marcam..",
+    "description": "Atuamos de forma integrada para planejar, organizar e executar experiências completas, cuidando de cada etapa com atenção, eficiência e sensibilidade. Nossos serviços se adaptam às necessidades de cada cliente, garantindo soluções personalizadas, fluidez operacional e experiências bem conduzidas do início ao fim.",
+    "items": [
+      {
+        "title": "AGÊNCIA DE TURISMO E EVENTOS",
+        "description": "Somos uma agência especializada em turismo, logística e organização de eventos."
+      },
+      {
+        "title": "PROGRAMA DE VISITAS À FÀBRICA",
+        "description": "Oferecemos soluções completas em turismo corporativo, guiamento especializado e programas de visita a fábricas, proporcionando experiências estratégicas que fortalecem relacionamentos e valorizam marcas."
+      },
+      {
+        "title": "VIAGEM DE INCENTIVO",
+        "description": "Políticas de viagem claras e bem estruturadas;\nAplicação eficiente e estratégia de recursos;\nAtendimento direto com a equipe da The Clock, do início ao fim;\nProfissionais experientes, focados na qualidade e na excelência da experiência."
+      },
+      {
+        "title": "PLANEJAMENTO",
+        "description": "Planejamos todas as etapas com soluções integradas e gestão eficiente, cuidando de cada detalhe para transformar experiências em sucesso."
+      },
+      {
+        "title": "ATENDIMENTO / STAFF",
+        "description": "Coordenação geral e logística\nRSVP\nReceptivo\nCoordenação Aeroporto\nDelivery de materiais\nSecretaria\nAssessoria e staff para evento\nGestão operacional"
+      },
+      {
+        "title": "LOGÍSTICA",
+        "description": "Compra de passagens aéreas nacionais e internacionais, com gestão estratégica de custos;\nContratação de transfers e suporte completo em logística terrestre;\nPlanejamento operacional com mapeamento de rotas e cronometria precisa das ações;\nSuporte integral às operações logísticas de viagens e eventos."
+      },
+      {
+        "title": "HOTELARIA",
+        "description": "Contratação de hotéis com gestão eficiente e foco na melhor experiência para cada viagem ou evento."
+      },
+      {
+        "title": "EVENTOS",
+        "description": "Produção de eventos e confraternizações, com organização de momentos especiais — almoços, jantares e experiências que fortalecem relacionamentos."
+      },
+      {
+        "title": "CITY TOUR",
+        "description": "Organização de atividades exclusivas e city tours personalizados, proporcionando experiências culturais e momentos inesquecíveis."
+      }
+    ]
+  },
+  "dmc": {
+    "tag": "D M C",
+    "title": "Destination Management Company",
+    "description1": "Especialistas em gestão de destinos e experiências corporativas. Atuamos como parceiro estratégico no Brasil, oferecendo soluções completas para viagens, eventos e programas de incentivo. Com conhecimento local e rede sólida de fornecedores, asseguramos qualidade, segurança e resultados consistentes.",
+    "description2": "Transformamos objetivos em experiências memoráveis."
+  },
+  "contact": {
+    "tag": "C O N T A T O",
+    "title": "Vamos nos conhecer?",
+    "form": {
+      "name": "Nome",
+      "namePlaceholder": "Digite seu nome",
+      "email": "E-mail",
+      "emailPlaceholder": "Digite seu e-mail",
+      "message": "Mensagem",
+      "messagePlaceholder": "Digite sua mensagem",
+      "terms": "Eu aceito os termos e condições.",
+      "submit": "Enviar mensagem",
+      "success": "Mensagem enviada com sucesso! Entraremos em contato em breve."
+    },
+    "errors": {
+      "nameRequired": "Nome é obrigatório",
+      "emailRequired": "E-mail é obrigatório",
+      "emailInvalid": "E-mail inválido",
+      "messageRequired": "Mensagem é obrigatória",
+      "messageMinLength": "Mensagem deve ter pelo menos 10 caracteres",
+      "termsRequired": "Você deve aceitar os termos"
+    },
+    "info": {
+      "title": "Informações de contato:",
+      "social": "Nossas redes:"
+    }
+  },
+  "footer": {
+    "nav": {
+      "home": "HOME",
+      "about": "SOBRE NÓS",
+      "services": "SERVIÇOS",
+      "dmc": "DMC",
+      "contact": "CONTATO"
+    },
+    "legal": {
+      "terms": "Termos de uso",
+      "privacy": "Política de Privacidade",
+      "cookies": "Cookies"
+    },
+    "copyright": "© 2025 The Clock"
+  },
+  "whatsapp": {
+    "label": "What's App",
+    "message": "Olá! Gostaria de mais informações sobre os serviços da The Clock."
+  },
+  "aria": {
+    "portuguese": "Português",
+    "english": "English",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

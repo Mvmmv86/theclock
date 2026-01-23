@@ -1,0 +1,147 @@
+{
+  "header": {
+    "nav": {
+      "home": "Home",
+      "about": "About us",
+      "services": "Services",
+      "dmc": "DMC",
+      "contact": "Contact"
+    },
+    "menu": {
+      "close": "Close menu",
+      "open": "Open menu"
+    }
+  },
+  "hero": {
+    "headline": "Since the beginning of time, mankind has been obsessed with time.",
+    "headlineItalicWord": "mankind",
+    "subtitle": "Today, a watch is not just a time instrument, it's a symbol of efficiency.",
+    "scrollLabel": "Scroll to next section"
+  },
+  "stats": {
+    "tag": "A B O U T   U S",
+    "stats": {
+      "years": "years of experience",
+      "solutions": "tailor-made solutions",
+      "management": "event management"
+    },
+    "title": "The Clock is the perfect sync for your trip or event.",
+    "description1": "We are a union of experienced professionals, offering dynamic and personalized services for trips and events.",
+    "description2": "With over 15 years of experience, we plan unique solutions for projects of all sizes, taking care of every detail to deliver memorable and efficient experiences.",
+    "cta": "Get in touch"
+  },
+  "purpose": {
+    "tag": "A B O U T   U S",
+    "title": "We create experiences with purpose",
+    "description": "We plan and execute each project with strategic vision, attention to detail and total focus on the experience. Our purpose is to transform ideas into memorable moments, aligning efficiency, aesthetics and results for brands and people.",
+    "differentials": [
+      "Attention to every detail.",
+      "Care and delight of participants.",
+      "Brand visibility and enhancement.",
+      "Personalized service.",
+      "Resource optimization."
+    ]
+  },
+  "services": {
+    "tag": "S E R V I C E S",
+    "title": "Moments that connect, experiences that leave a mark..",
+    "description": "We work in an integrated way to plan, organize and execute complete experiences, taking care of each stage with attention, efficiency and sensitivity. Our services adapt to each client's needs, ensuring personalized solutions, operational fluidity and well-conducted experiences from start to finish.",
+    "items": [
+      {
+        "title": "TOURISM AND EVENTS AGENCY",
+        "description": "We are an agency specialized in tourism, logistics and event organization."
+      },
+      {
+        "title": "FACTORY VISIT PROGRAM",
+        "description": "We offer complete solutions in corporate tourism, specialized guidance and factory visit programs, providing strategic experiences that strengthen relationships and enhance brands."
+      },
+      {
+        "title": "INCENTIVE TRAVEL",
+        "description": "Clear and well-structured travel policies;\nEfficient application and resource strategy;\nDirect service with The Clock team, from start to finish;\nExperienced professionals, focused on quality and excellence of the experience."
+      },
+      {
+        "title": "PLANNING",
+        "description": "We plan all stages with integrated solutions and efficient management, taking care of every detail to transform experiences into success."
+      },
+      {
+        "title": "SERVICE / STAFF",
+        "description": "General coordination and logistics\nRSVP\nReception\nAirport Coordination\nMaterial Delivery\nSecretariat\nAdvisory and event staff\nOperational management"
+      },
+      {
+        "title": "LOGISTICS",
+        "description": "Purchase of national and international airline tickets, with strategic cost management;\nHiring of transfers and complete support in ground logistics;\nOperational planning with route mapping and precise timing of actions;\nFull support for travel and event logistics operations."
+      },
+      {
+        "title": "HOSPITALITY",
+        "description": "Hotel contracting with efficient management and focus on the best experience for each trip or event."
+      },
+      {
+        "title": "EVENTS",
+        "description": "Production of events and gatherings, with organization of special moments — lunches, dinners and experiences that strengthen relationships."
+      },
+      {
+        "title": "CITY TOUR",
+        "description": "Organization of exclusive activities and personalized city tours, providing cultural experiences and unforgettable moments."
+      }
+    ]
+  },
+  "dmc": {
+    "tag": "D M C",
+    "title": "Destination Management Company",
+    "description1": "Specialists in destination management and corporate experiences. We act as a strategic partner in Brazil, offering complete solutions for travel, events and incentive programs. With local knowledge and a solid network of suppliers, we ensure quality, safety and consistent results.",
+    "description2": "We transform goals into memorable experiences."
+  },
+  "contact": {
+    "tag": "C O N T A C T",
+    "title": "Shall we get to know each other?",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Enter your name",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email",
+      "message": "Message",
+      "messagePlaceholder": "Enter your message",
+      "terms": "I accept the terms and conditions.",
+      "submit": "Send message",
+      "success": "Message sent successfully! We will contact you soon."
+    },
+    "errors": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email",
+      "messageRequired": "Message is required",
+      "messageMinLength": "Message must be at least 10 characters",
+      "termsRequired": "You must accept the terms"
+    },
+    "info": {
+      "title": "Contact information:",
+      "social": "Our social media:"
+    }
+  },
+  "footer": {
+    "nav": {
+      "home": "HOME",
+      "about": "ABOUT US",
+      "services": "SERVICES",
+      "dmc": "DMC",
+      "contact": "CONTACT"
+    },
+    "legal": {
+      "terms": "Terms of use",
+      "privacy": "Privacy Policy",
+      "cookies": "Cookies"
+    },
+    "copyright": "© 2025 The Clock"
+  },
+  "whatsapp": {
+    "label": "What's App",
+    "message": "Hello! I would like more information about The Clock services."
+  },
+  "aria": {
+    "portuguese": "Portuguese",
+    "english": "English",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}
