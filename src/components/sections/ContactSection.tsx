@@ -45,6 +45,7 @@ export function ContactSection() {
   const [errors, setErrors] = useState<FormErrors>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
   const validateForm = (): boolean => {
     const newErrors: FormErrors = {};
@@ -79,13 +80,30 @@ export function ContactSection() {
     if (!validateForm()) return;
 
     setIsSubmitting(true);
+    setSubmitError(null);
 
     try {
-      await new Promise((resolve) => setTimeout(resolve, 2000));
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          message: formData.message,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Erro ao enviar mensagem');
+      }
+
       setIsSuccess(true);
       setFormData({ name: "", email: "", message: "", acceptTerms: false });
     } catch (error) {
       console.error("Error submitting form:", error);
+      setSubmitError(t.contact.errors.submitError || 'Erro ao enviar mensagem. Tente novamente.');
     } finally {
       setIsSubmitting(false);
     }
@@ -134,6 +152,17 @@ export function ContactSection() {
                 className="mb-6 p-4 rounded-lg bg-green-50 border border-green-200 text-green-800"
               >
                 {t.contact.form.success}
+              </motion.div>
+            )}
+
+            {/* Error Message */}
+            {submitError && (
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="mb-6 p-4 rounded-lg bg-red-50 border border-red-200 text-red-800"
+              >
+                {submitError}
               </motion.div>
             )}
 
@@ -199,7 +228,7 @@ export function ContactSection() {
               <div className="flex flex-col gap-2">
                 {/* Email */}
                 <a
-                  href="mailto:contato@theclock.com"
+                  href="mailto:orcamentos@theclockeventos.com.br"
                   className="flex items-center gap-2 text-[14px] text-neutral-gray-700 hover:text-primary-purple transition-colors"
                 >
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -211,7 +240,7 @@ export function ContactSection() {
                       strokeLinejoin="round"
                     />
                   </svg>
-                  contato@theclock.com
+                  orcamentos@theclockeventos.com.br
                 </a>
 
                 {/* Phone */}

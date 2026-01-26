@@ -111,7 +111,8 @@
       "emailInvalid": "Invalid email",
       "messageRequired": "Message is required",
       "messageMinLength": "Message must be at least 10 characters",
-      "termsRequired": "You must accept the terms"
+      "termsRequired": "You must accept the terms",
+      "submitError": "Error sending message. Please try again."
     },
     "info": {
       "title": "Contact information:",

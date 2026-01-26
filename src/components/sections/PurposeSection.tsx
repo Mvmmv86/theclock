@@ -33,7 +33,7 @@ import { useI18n } from "@/contexts/I18nContext";
 export function PurposeSection() {
   const { t } = useI18n();
   const sectionRef = useRef<HTMLElement>(null);
-  const isInView = useInView(sectionRef, { once: true, amount: 0.3 });
+  const isInView = useInView(sectionRef, { once: true, amount: 0.1 });
 
   const differentials = t.purpose.differentials.map((text, index) => ({
     icon: `/images/purpose-icon-${index + 1}.svg`,
@@ -57,7 +57,7 @@ export function PurposeSection() {
             className="flex flex-col gap-6 text-center"
             initial={{ opacity: 0, y: -50 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, ease: "easeOut" }}
+            transition={{ duration: 2.5, ease: "easeOut" }}
           >
             {/* Tag "SOBRE NÓS" - 12px, weight 600, espaçado */}
             <div className="flex items-center justify-center gap-2">
@@ -94,8 +94,8 @@ export function PurposeSection() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{
-                  duration: 0.5,
-                  delay: 0.3 + index * 0.1,
+                  duration: 2,
+                  delay: 1.2 + index * 0.25,
                   ease: "easeOut",
                 }}
                 className={cn(

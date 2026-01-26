@@ -111,7 +111,8 @@
       "emailInvalid": "E-mail inválido",
       "messageRequired": "Mensagem é obrigatória",
       "messageMinLength": "Mensagem deve ter pelo menos 10 caracteres",
-      "termsRequired": "Você deve aceitar os termos"
+      "termsRequired": "Você deve aceitar os termos",
+      "submitError": "Erro ao enviar mensagem. Tente novamente."
     },
     "info": {
       "title": "Informações de contato:",

@@ -281,7 +281,7 @@ body {
 /* Desktop 1024px+ - Transição para 5 colunas */
 @media (min-width: 1024px) {
   .purpose-section {
-    height: 800px;
+    height: 560px;
   }
   .purpose-container {
     max-width: 900px;
@@ -309,12 +309,12 @@ body {
 @media (min-width: 1440px) {
   .purpose-section {
     width: 100%;
-    height: 1090px;
+    height: 720px;
   }
   .purpose-container {
     max-width: 1440px;
     width: 1440px;
-    height: 1090px;
+    height: 720px;
   }
   .purpose-content {
     max-width: 960px;
@@ -339,12 +339,12 @@ body {
 @media (min-width: 1920px) {
   .purpose-section {
     width: 100%;
-    height: 1024px;
+    height: 680px;
   }
   .purpose-container {
     max-width: 1440px;
     width: 1440px;
-    height: 1024px;
+    height: 680px;
   }
   .purpose-content {
     max-width: 1440px;
@@ -369,12 +369,12 @@ body {
 @media (min-width: 2440px) {
   .purpose-section {
     width: 100%;
-    height: 1090px;
+    height: 720px;
   }
   .purpose-container {
     max-width: 1440px;
     width: 1440px;
-    height: 1090px;
+    height: 720px;
   }
   .purpose-content {
     max-width: 1440px;
