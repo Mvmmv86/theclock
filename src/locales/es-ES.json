@@ -1,0 +1,242 @@
+{
+  "header": {
+    "nav": {
+      "home": "Home",
+      "about": "Sobre nosotros",
+      "services": "Servicios",
+      "dmc": "DMC",
+      "contact": "Contacto"
+    },
+    "menu": {
+      "close": "Cerrar menú",
+      "open": "Abrir menú"
+    }
+  },
+  "hero": {
+    "headline": "Desde que el mundo es mundo, la humanidad es fascinada con el tiempo.",
+    "headlineItalicWord": "humanidad",
+    "subtitle": "Hoy, el reloj no es solo un instrumento para medir el tiempo, es un símbolo de eficiencia.",
+    "scrollLabel": "Desplazar a la siguiente sección"
+  },
+  "stats": {
+    "tag": "SOBRE NOSOTROS",
+    "stats": {
+      "years": "años de experiencia",
+      "solutions": "soluciones a medida",
+      "management": "gestión de eventos"
+    },
+    "title": "The Clock es la sincronía perfecta para tu viaje o evento.",
+    "description1": "Somos la unión de profesionales con experiencia, ofreciendo servicios dinámicos y personalizados para viajes y eventos.",
+    "description2": "Con más de 15 años de trayectoria, diseñamos soluciones únicas para proyectos de distintos tamaños, cuidando cada detalle para ofrecer experiencias memorables y eficientes.",
+    "cta": "Habla con nosotros"
+  },
+  "purpose": {
+    "tag": "SOBRE NOSOTROS",
+    "title": "Creamos experiencias con propósito",
+    "description": "Planificamos y ejecutamos cada proyecto con visión estratégica, atención a los detalles y enfoque total en la experiencia. Nuestro propósito es transformar ideas en momentos memorables, alineando eficiencia, estética y resultados para marcas y personas.",
+    "differentials": [
+      "La atención a cada detalle.",
+      "El cuidado y encantamiento de los participantes.",
+      "La visibilidad y valorización de la marca.",
+      "La atención personalizada.",
+      "La optimización de recursos."
+    ]
+  },
+  "services": {
+    "tag": "SERVICIOS",
+    "title": "Momentos que conectan, experiencias que marcan.",
+    "description": "Actuamos de forma integrada para planificar, organizar y ejecutar experiencias completas, cuidando cada etapa con atención, eficiencia y sensibilidad. Nuestros servicios se adaptan a las necesidades de cada cliente, garantizando soluciones personalizadas, fluidez operativa y experiencias bien gestionadas de principio a fin.",
+    "items": [
+      {
+        "title": "AGENCIA DE TURISMO Y EVENTOS",
+        "description": "Somos una agencia especializada en turismo, logística y organización de eventos."
+      },
+      {
+        "title": "PROGRAMA DE VISITAS A FÁBRICA",
+        "description": "Ofrecemos soluciones completas en turismo corporativo, guía especializado y programas de visita a fábricas, proporcionando experiencias estratégicas que fortalecen relaciones y valorizan marcas."
+      },
+      {
+        "title": "VIAJE DE INCENTIVO",
+        "description": "Políticas de viaje claras y bien estructuradas;\nAplicación eficiente y estrategia de recursos;\nAtención directa con el equipo de The Clock, de principio a fin;\nProfesionales experimentados, centrados en la calidad y en ofrecer una experiencia excelente."
+      },
+      {
+        "title": "PLANIFICACIÓN",
+        "description": "Planificamos todas las etapas con soluciones integradas y gestión eficiente, cuidando cada detalle para transformar experiencias en éxito."
+      },
+      {
+        "title": "ATENCIÓN / STAFF",
+        "description": "Coordinación general y logística\nRSVP\nRecepción\nCoordinación en aeropuerto\nEntrega de materiales\nSecretaría\nAsesoría y staff para eventos\nGestión operacional"
+      },
+      {
+        "title": "LOGÍSTICA",
+        "description": "Compra de billetes aéreos nacionales e internacionales, con gestión estratégica de costes;\nContratación de transfers y soporte completo en logística terrestre;\nPlanificación operativa con mapeo de rutas y cronometría precisa de las acciones;\nSoporte integral a las operaciones logísticas de viajes y eventos."
+      },
+      {
+        "title": "HOTELERÍA",
+        "description": "Contratación de hoteles con gestión eficiente y enfoque en la mejor experiencia para cada viaje o evento."
+      },
+      {
+        "title": "EVENTOS",
+        "description": "Organización de eventos y celebraciones, con coordinación de momentos especiales — almuerzos, cenas y experiencias que fortalecen relaciones."
+      },
+      {
+        "title": "CITY TOUR",
+        "description": "Organización de actividades exclusivas y city tours personalizados, ofreciendo experiencias culturales y momentos inolvidables."
+      }
+    ]
+  },
+  "dmc": {
+    "tag": "DMC",
+    "title": "Destination Management Company",
+    "description1": "Especialistas en gestión de destinos y experiencias corporativas. Actuamos como socio estratégico en Brasil, ofreciendo soluciones completas para viajes, eventos y programas de incentivo. Con conocimiento local y red sólida de proveedores, garantizamos calidad, seguridad y resultados consistentes.",
+    "description2": "Transformamos objetivos en experiencias memorables."
+  },
+  "contact": {
+    "tag": "CONTACTO",
+    "title": "¿Quieres conocernos?",
+    "form": {
+      "name": "Nombre",
+      "namePlaceholder": "Ingrese su nombre",
+      "email": "Correo electrónico",
+      "emailPlaceholder": "Ingrese su correo electrónico",
+      "message": "Mensaje",
+      "messagePlaceholder": "Ingrese su mensaje",
+      "terms": "Acepto los términos y condiciones.",
+      "submit": "Enviar mensaje",
+      "success": "¡Mensaje enviado con éxito! Nos pondremos en contacto pronto."
+    },
+    "errors": {
+      "nameRequired": "El nombre es obligatorio",
+      "emailRequired": "El correo es obligatorio",
+      "emailInvalid": "Correo electrónico inválido",
+      "messageRequired": "El mensaje es obligatorio",
+      "messageMinLength": "El mensaje debe tener al menos 10 caracteres",
+      "termsRequired": "Debe aceptar los términos",
+      "submitError": "Error al enviar el mensaje. Inténtelo de nuevo."
+    },
+    "info": {
+      "title": "Información de contacto:",
+      "social": "Nuestras redes:"
+    }
+  },
+  "footer": {
+    "nav": {
+      "home": "HOME",
+      "about": "SOBRE NOSOTROS",
+      "services": "SERVICIOS",
+      "dmc": "DMC",
+      "contact": "CONTACTO"
+    },
+    "legal": {
+      "terms": "Términos de uso",
+      "privacy": "Política de Privacidad",
+      "cookies": "Cookies"
+    },
+    "copyright": "© 2025 The Clock"
+  },
+  "whatsapp": {
+    "label": "What's App",
+    "message": "¡Hola! Me gustaría más información sobre los servicios de The Clock."
+  },
+  "aria": {
+    "portuguese": "Português",
+    "english": "English",
+    "spanish": "Español",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  },
+  "legal": {
+    "backToHome": "Volver al sitio",
+    "terms": {
+      "title": "Términos de Uso",
+      "section1": {
+        "title": "1. Aceptación de los Términos",
+        "content": "Al acceder a este sitio, el usuario acepta los presentes Términos de Uso."
+      },
+      "section2": {
+        "title": "2. Uso del Sitio",
+        "content": "El sitio tiene finalidad exclusivamente informativa y de contacto comercial. El usuario se compromete a no utilizar el sitio para fines ilegales o que violen la legislación vigente."
+      },
+      "section3": {
+        "title": "3. Formulario de Contacto",
+        "content": "La información proporcionada en el formulario debe ser verídica y es responsabilidad del usuario."
+      },
+      "section4": {
+        "title": "4. Botón de WhatsApp",
+        "content": "Al hacer clic en el botón de WhatsApp, el usuario será redirigido a una plataforma externa, sujeta a las políticas de privacidad del propio WhatsApp."
+      },
+      "section5": {
+        "title": "5. Limitación de Responsabilidad",
+        "content": "El sitio no se responsabiliza por eventuales fallas técnicas, indisponibilidad temporal o contenidos de terceros."
+      },
+      "section6": {
+        "title": "6. Modificaciones de los Términos",
+        "content": "Los Términos de Uso pueden ser modificados en cualquier momento, sin previo aviso."
+      }
+    },
+    "privacy": {
+      "title": "Política de Privacidad",
+      "section1": {
+        "title": "1. Información General",
+        "content": "Esta Política de Privacidad describe cómo los datos personales de los usuarios son recopilados, usados y protegidos al acceder al sitio www.theclock.com.br, de responsabilidad de THE CLOCK EVENTOS E TURISMO LTDA, CNPJ 28.982.236/0001-90.",
+        "content2": "Al utilizar este sitio, el usuario acepta esta Política."
+      },
+      "section2": {
+        "title": "2. Recopilación de Datos",
+        "content": "Recopilamos solo los datos proporcionados voluntariamente por el usuario a través del formulario de contacto, tales como:",
+        "item1": "Nombre",
+        "item2": "Correo electrónico",
+        "item3": "Teléfono",
+        "item4": "Mensaje"
+      },
+      "section3": {
+        "title": "3. Finalidad del Uso de los Datos",
+        "content": "Los datos recopilados se utilizan exclusivamente para:",
+        "item1": "Responder solicitudes enviadas por el formulario",
+        "item2": "Contactar al usuario por correo electrónico o WhatsApp"
+      },
+      "section4": {
+        "title": "4. Compartición de Datos",
+        "content": "Los datos personales no se venden ni comparten con terceros, excepto cuando sea necesario para el cumplimiento de obligaciones legales."
+      },
+      "section5": {
+        "title": "5. Almacenamiento y Seguridad",
+        "content": "Los datos se almacenan de forma segura y solo durante el tiempo necesario para atender las finalidades descritas en esta Política."
+      },
+      "section6": {
+        "title": "6. Derechos del Usuario",
+        "content": "El usuario puede solicitar acceso, corrección o eliminación de sus datos personales en cualquier momento, contactando por correo electrónico a contato@theclock.com.br."
+      },
+      "section7": {
+        "title": "7. Modificaciones",
+        "content": "Esta Política puede ser actualizada en cualquier momento, siendo recomendada la revisión periódica."
+      },
+      "section8": {
+        "title": "8. Contacto"
+      }
+    },
+    "cookies": {
+      "title": "Política de Cookies",
+      "section1": {
+        "title": "1. Qué son las Cookies",
+        "content": "Las cookies son pequeños archivos almacenados en el navegador del usuario para mejorar la experiencia de navegación."
+      },
+      "section2": {
+        "title": "2. Uso de Cookies",
+        "content": "Este sitio puede utilizar cookies para:",
+        "item1": "Funcionamiento básico del sitio",
+        "item2": "Análisis simple de acceso y rendimiento",
+        "content2": "No utilizamos cookies para recopilar información sensible."
+      },
+      "section3": {
+        "title": "3. Gestión de Cookies",
+        "content": "El usuario puede, en cualquier momento, desactivar las cookies en la configuración de su navegador."
+      },
+      "section4": {
+        "title": "4. Modificaciones",
+        "content": "Esta Política de Cookies puede ser actualizada sin previo aviso."
+      }
+    }
+  }
+}

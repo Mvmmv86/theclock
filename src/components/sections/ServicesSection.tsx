@@ -160,25 +160,46 @@ export function ServicesSection() {
                         sizes="(max-width: 720px) 100vw, (max-width: 1024px) 50vw, (max-width: 1440px) 304px, 464px"
                       />
 
-                      {/* Gradient Overlay */}
+                      {/* Gradient Overlay - leve por padrão */}
                       <div
-                        className="absolute inset-0 z-[1]"
+                        className="absolute inset-0 z-[1] transition-all duration-300 opacity-100 group-hover:opacity-0"
                         style={{
-                          background: "linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.8) 100%)",
+                          background: "linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(0,0,0,0.8) 100%)",
+                        }}
+                      />
+                      {/* Gradient Overlay - escuro no hover (conforme Figma) */}
+                      <div
+                        className="absolute inset-0 z-[1] transition-all duration-300 opacity-0 group-hover:opacity-100"
+                        style={{
+                          background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.7) 50%, rgba(0,0,0,0.9) 100%)",
                         }}
                       />
 
-                      {/* Content */}
+                      {/* Content - Hover reveal animation */}
                       <div className="services-card-content">
-                        {/* Title */}
-                        <h3 className="text-[16px] lg:text-[20px] font-semibold text-neutral-white leading-tight">
+                        {/* Title - sempre visível, sobe no hover */}
+                        <h3 className="text-[16px] lg:text-[20px] font-semibold text-neutral-white leading-tight transition-transform duration-300 group-hover:-translate-y-2">
                           {service.title}
                         </h3>
 
-                        {/* Description */}
-                        <p className="text-[14px] lg:text-body text-neutral-gray-200 leading-relaxed whitespace-pre-line">
-                          {service.description}
-                        </p>
+                        {/* Description - aparece no hover */}
+                        <div className="max-h-0 overflow-hidden opacity-0 transition-all duration-300 ease-out group-hover:max-h-[300px] group-hover:opacity-100 group-hover:mt-3">
+                          {/* Cards com bullet points: indexes 2, 4, 5 (Viagem Incentivo, Staff, Logística) */}
+                          {[2, 4, 5].includes(globalIndex) ? (
+                            <ul className="text-[14px] lg:text-body text-neutral-gray-200 leading-relaxed space-y-1">
+                              {service.description.split('\n').map((line, idx) => (
+                                <li key={idx} className="flex items-start gap-2">
+                                  <span className="text-neutral-gray-200 mt-1">•</span>
+                                  <span>{line.replace(/^[\s;]+|[;\s]+$/g, '')}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          ) : (
+                            <p className="text-[14px] lg:text-body text-neutral-gray-200 leading-relaxed whitespace-pre-line">
+                              {service.description}
+                            </p>
+                          )}
+                        </div>
                       </div>
                     </motion.div>
                   );

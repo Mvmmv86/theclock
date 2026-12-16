@@ -8,12 +8,12 @@ Website institucional da The Clock, uma DMC (Destination Management Company) esp
 - **TypeScript** - Tipagem estática
 - **Tailwind CSS** - Estilização utility-first
 - **Framer Motion** - Animações
-- **i18n** - Internacionalização (pt-BR / en-US)
+- **i18n** - Internacionalização (pt-BR / en-US / es-ES)
 
 ## Requisitos
 
-- Node.js 18.17 ou superior
-- npm 9+ ou yarn 1.22+
+- Node.js e npm (build validado com Node.js 24 e npm 11)
+- PHP com OpenSSL na hospedagem para enviar e-mails pelo formulário
 
 ## Instalação
 
@@ -23,7 +23,7 @@ git clone https://github.com/Mvmmv86/theclock.git
 cd theclock
 
 # Instale as dependências
-npm install
+npm ci
 ```
 
 ## Executando o Projeto
@@ -34,29 +34,15 @@ npm install
 npm run dev
 ```
 
-O servidor será iniciado em `http://localhost:3000`
-
-Para usar uma porta diferente:
-
-```bash
-npm run dev -- -p 4000
-```
+Abra `http://localhost:4000`. O servidor de desenvolvimento do Next.js não executa PHP.
 
 ### Build de Produção
 
 ```bash
-# Gerar build
 npm run build
-
-# Executar build
-npm run start
 ```
 
-### Lint
-
-```bash
-npm run lint
-```
+O Next.js gera o site estático em `out/`. A geração baixa a fonte Montserrat e dispensa credenciais de e-mail.
 
 ## Estrutura do Projeto
 
@@ -75,11 +61,15 @@ src/
 ├── lib/                    # Utilitários
 ├── locales/                # Arquivos de tradução
 │   ├── pt-BR.json
-│   └── en-US.json
+│   ├── en-US.json
+│   └── es-ES.json
 └── types/                  # TypeScript types
 public/
+├── docs/                   # Políticas e termos em PDF
 ├── icons/                  # Ícones SVG
-└── images/                 # Imagens do site
+├── images/                 # Imagens do site
+└── videos/                 # Vídeos da abertura e da seção DMC
+hosting/                    # Complementos para Apache e PHP
 ```
 
 ## Seções do Site
@@ -94,37 +84,21 @@ public/
 
 ## Internacionalização (i18n)
 
-O site suporta dois idiomas:
+O site oferece três idiomas.
+
 - Português (pt-BR) - padrão
 - Inglês (en-US)
+- Espanhol (es-ES)
 
 Os textos estão em `src/locales/`. Para adicionar traduções, edite os arquivos JSON correspondentes.
 
-## Variáveis de Ambiente
+## Hospedagem com Apache e PHP
 
-Crie um arquivo `.env.local` na raiz do projeto (se necessário):
+O site usa a exportação estática do Next.js. Para montar o pacote de publicação, use o conteúdo de `out/` e acrescente `hosting/.htaccess` e `hosting/api/contact.php` nos caminhos `.htaccess` e `api/contact.php` da raiz pública. Deixe a página de demonstração `test/` fora do pacote.
 
-```env
-# Exemplo de variáveis (adicione conforme necessário)
-NEXT_PUBLIC_API_URL=https://api.example.com
-```
+O formulário envia as mensagens para `/api/contact.php`. Configure `SMTP_HOST`, `SMTP_USER` (endereço de e-mail do remetente), `SMTP_PASSWORD` e `CONTACT_EMAIL` (destinatário) no ambiente do servidor PHP. Sem essa configuração, o endpoint responde com HTTP 503. Mantenha senhas e arquivos de configuração privados fora da raiz pública e do Git.
 
-## Deploy
-
-### Vercel (Recomendado)
-
-1. Conecte o repositório GitHub na Vercel
-2. Configure as variáveis de ambiente
-3. Deploy automático a cada push na branch main
-
-### Outros provedores
-
-```bash
-npm run build
-npm run start
-```
-
-O build gera arquivos estáticos em `.next/` que podem ser servidos por qualquer servidor Node.js.
+A rota antiga `/api/contact` do Next.js usa `RESEND_API_KEY` e `CONTACT_EMAIL` apenas quando executada em um servidor Next.js. A exportação estática não executa essa rota.
 
 ## Contribuição
 

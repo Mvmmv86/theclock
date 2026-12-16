@@ -2,50 +2,50 @@
   "header": {
     "nav": {
       "home": "Home",
-      "about": "About us",
+      "about": "About Us",
       "services": "Services",
       "dmc": "DMC",
       "contact": "Contact"
     },
     "menu": {
-      "close": "Close menu",
-      "open": "Open menu"
+      "close": "Close Menu",
+      "open": "Open Menu"
     }
   },
   "hero": {
-    "headline": "Since the beginning of time, mankind has been obsessed with time.",
-    "headlineItalicWord": "mankind",
-    "subtitle": "Today, a watch is not just a time instrument, it's a symbol of efficiency.",
+    "headline": "Since the dawn of humanity, people have been fascinated by time.",
+    "headlineItalicWord": "humanity",
+    "subtitle": "Today, a watch is more than a timepiece – it is a symbol of efficiency.",
     "scrollLabel": "Scroll to next section"
   },
   "stats": {
-    "tag": "A B O U T   U S",
+    "tag": "ABOUT US",
     "stats": {
       "years": "years of experience",
       "solutions": "tailor-made solutions",
       "management": "event management"
     },
-    "title": "The Clock is the perfect sync for your trip or event.",
-    "description1": "We are a union of experienced professionals, offering dynamic and personalized services for trips and events.",
-    "description2": "With over 15 years of experience, we plan unique solutions for projects of all sizes, taking care of every detail to deliver memorable and efficient experiences.",
+    "title": "The Clock is the perfect timing for your trip or event.",
+    "description1": "We are a team of experienced professionals offering dynamic and personalized travels and event services.",
+    "description2": "With over 15 years of experience, we design unique solutions for projects of all sizes, handling every detail to deliver memorable and efficient experiences.",
     "cta": "Get in touch"
   },
   "purpose": {
-    "tag": "A B O U T   U S",
-    "title": "We create experiences with purpose",
-    "description": "We plan and execute each project with strategic vision, attention to detail and total focus on the experience. Our purpose is to transform ideas into memorable moments, aligning efficiency, aesthetics and results for brands and people.",
+    "tag": "ABOUT US",
+    "title": "We create purposeful experiences",
+    "description": "We plan and execute every project with strategic vision, meticulous attention to detail, and a strong focus on the participant experience. Our mission is to transform ideas into memorable moments, aligning efficiency, aesthetics, and measurable results for brands and people.",
     "differentials": [
       "Attention to every detail.",
-      "Care and delight of participants.",
+      "Care and delight of participant.",
       "Brand visibility and enhancement.",
       "Personalized service.",
       "Resource optimization."
     ]
   },
   "services": {
-    "tag": "S E R V I C E S",
-    "title": "Moments that connect, experiences that leave a mark..",
-    "description": "We work in an integrated way to plan, organize and execute complete experiences, taking care of each stage with attention, efficiency and sensitivity. Our services adapt to each client's needs, ensuring personalized solutions, operational fluidity and well-conducted experiences from start to finish.",
+    "tag": "SERVICES",
+    "title": "Moments that connect. Experiences that leave a mark.",
+    "description": "We work in an integrated way to plan, organize and execute end-to-end experiences, caring each stage with attention, efficiency, and sensitivity. Our services adapt to each client's needs, ensuring personalized solutions, operational fluidity and well-executed experiences from start to finish.",
     "items": [
       {
         "title": "TOURISM AND EVENTS AGENCY",
@@ -57,7 +57,7 @@
       },
       {
         "title": "INCENTIVE TRAVEL",
-        "description": "Clear and well-structured travel policies;\nEfficient application and resource strategy;\nDirect service with The Clock team, from start to finish;\nExperienced professionals, focused on quality and excellence of the experience."
+        "description": "Clear and well-structured travel policies;\nEfficient implementation and resource strategy;\nDirect service from The Clock team, from start to finish;\nExperienced professionals focused on quality and excellence."
       },
       {
         "title": "PLANNING",
@@ -65,35 +65,35 @@
       },
       {
         "title": "SERVICE / STAFF",
-        "description": "General coordination and logistics\nRSVP\nReception\nAirport Coordination\nMaterial Delivery\nSecretariat\nAdvisory and event staff\nOperational management"
+        "description": "General coordination and logistics\nRSVP\nReception\nAirport Coordination\nMaterial Delivery\nAdministrative support\nAdvisory services and event staff\nOperational management"
       },
       {
         "title": "LOGISTICS",
-        "description": "Purchase of national and international airline tickets, with strategic cost management;\nHiring of transfers and complete support in ground logistics;\nOperational planning with route mapping and precise timing of actions;\nFull support for travel and event logistics operations."
+        "description": "Purchase of domestic and international airline tickets with strategic cost management;\nContracting of transfers and providing full ground logistics support;\nOperational planning with route mapping and precise timing;\nFull support for travel and event logistics operations;"
       },
       {
         "title": "HOSPITALITY",
-        "description": "Hotel contracting with efficient management and focus on the best experience for each trip or event."
+        "description": "Hotel contracting with efficient management and a focus on the best experience for each trip or event."
       },
       {
         "title": "EVENTS",
-        "description": "Production of events and gatherings, with organization of special moments — lunches, dinners and experiences that strengthen relationships."
+        "description": "Events production and gatherings, organizing special moments — lunches, dinners and experiences that strengthen relationships."
       },
       {
         "title": "CITY TOUR",
-        "description": "Organization of exclusive activities and personalized city tours, providing cultural experiences and unforgettable moments."
+        "description": "Organization of exclusive activities and personalized city tours that provide cultural experiences and unforgettable moments."
       }
     ]
   },
   "dmc": {
-    "tag": "D M C",
+    "tag": "DMC",
     "title": "Destination Management Company",
-    "description1": "Specialists in destination management and corporate experiences. We act as a strategic partner in Brazil, offering complete solutions for travel, events and incentive programs. With local knowledge and a solid network of suppliers, we ensure quality, safety and consistent results.",
-    "description2": "We transform goals into memorable experiences."
+    "description1": "Specialists in destination management and corporate experiences, we act as a strategic partner in Brazil offering complete solutions for travel, events, and incentive programs. With local expertise and a strong supplier network, we ensure quality, safety, and consistent results.",
+    "description2": "We turn goals into memorable experiences."
   },
   "contact": {
-    "tag": "C O N T A C T",
-    "title": "Shall we get to know each other?",
+    "tag": "CONTACT",
+    "title": "Let's get in touch.",
     "form": {
       "name": "Name",
       "namePlaceholder": "Enter your name",
@@ -102,8 +102,8 @@
       "message": "Message",
       "messagePlaceholder": "Enter your message",
       "terms": "I accept the terms and conditions.",
-      "submit": "Send message",
-      "success": "Message sent successfully! We will contact you soon."
+      "submit": "Send",
+      "success": "Message sent successfully! We will contact you shortly."
     },
     "errors": {
       "nameRequired": "Name is required",
@@ -111,12 +111,12 @@
       "emailInvalid": "Invalid email",
       "messageRequired": "Message is required",
       "messageMinLength": "Message must be at least 10 characters",
-      "termsRequired": "You must accept the terms",
+      "termsRequired": "You must accept the terms and conditions",
       "submitError": "Error sending message. Please try again."
     },
     "info": {
       "title": "Contact information:",
-      "social": "Our social media:"
+      "social": "Follow us on social media:"
     }
   },
   "footer": {
@@ -141,8 +141,102 @@
   "aria": {
     "portuguese": "Portuguese",
     "english": "English",
+    "spanish": "Spanish",
     "instagram": "Instagram",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "legal": {
+    "backToHome": "Back to website",
+    "terms": {
+      "title": "Terms of Use",
+      "section1": {
+        "title": "1. Acceptance of Terms",
+        "content": "By accessing this website, the user agrees to the Terms of Use."
+      },
+      "section2": {
+        "title": "2. Use of the Website",
+        "content": "The website is intended exclusively for informational purposes and commercial contact. The user agrees not to use the website for illegal purposes or in violation of applicable laws."
+      },
+      "section3": {
+        "title": "3. Contact Form",
+        "content": "The information provided in the form must be truthful and is the responsibility of the user."
+      },
+      "section4": {
+        "title": "4. WhatsApp Button",
+        "content": "By clicking the WhatsApp button, the user will be redirected to an external platform, subject to WhatsApp's own privacy policies."
+      },
+      "section5": {
+        "title": "5. Limitation of Liability",
+        "content": "The website is not responsible for any technical failures, temporary unavailability or third-party content."
+      },
+      "section6": {
+        "title": "6. Changes to Terms",
+        "content": "The Terms of Use may be changed at any time without prior notice."
+      }
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "section1": {
+        "title": "1. General Information",
+        "content": "This Privacy Policy describes how users' personal data is collected, used and protected when accessing www.theclock.com.br, under the responsibility of THE CLOCK EVENTOS E TURISMO LTDA, CNPJ 28.982.236/0001-90.",
+        "content2": "By using this website, the user agrees to this Policy."
+      },
+      "section2": {
+        "title": "2. Data Collection",
+        "content": "We only collect data voluntarily provided by the user through the contact form, such as:",
+        "item1": "Name",
+        "item2": "Email",
+        "item3": "Phone",
+        "item4": "Message"
+      },
+      "section3": {
+        "title": "3. Purpose of Data Use",
+        "content": "The collected data is used exclusively to:",
+        "item1": "Respond to requests sent through the form",
+        "item2": "Contact the user by email or WhatsApp"
+      },
+      "section4": {
+        "title": "4. Data Sharing",
+        "content": "Personal data is not sold or shared with third parties, except when necessary for compliance with legal obligations."
+      },
+      "section5": {
+        "title": "5. Storage and Security",
+        "content": "Data is stored securely and only for the time necessary to meet the purposes described in this Policy."
+      },
+      "section6": {
+        "title": "6. User Rights",
+        "content": "The user may request access, correction or deletion of their personal data at any time by contacting us at contato@theclock.com.br."
+      },
+      "section7": {
+        "title": "7. Changes",
+        "content": "This Policy may be updated at any time, and periodic review is recommended."
+      },
+      "section8": {
+        "title": "8. Contact"
+      }
+    },
+    "cookies": {
+      "title": "Cookie Policy",
+      "section1": {
+        "title": "1. What are Cookies",
+        "content": "Cookies are small files stored in the user's browser to improve the browsing experience."
+      },
+      "section2": {
+        "title": "2. Use of Cookies",
+        "content": "This website may use cookies for:",
+        "item1": "Basic website functionality",
+        "item2": "Simple access and performance analysis",
+        "content2": "We do not use cookies to collect sensitive information."
+      },
+      "section3": {
+        "title": "3. Cookie Management",
+        "content": "The user may, at any time, disable cookies in their browser settings."
+      },
+      "section4": {
+        "title": "4. Changes",
+        "content": "This Cookie Policy may be updated without prior notice."
+      }
+    }
   }
 }

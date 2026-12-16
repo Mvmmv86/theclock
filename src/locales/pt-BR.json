@@ -13,13 +13,13 @@
     }
   },
   "hero": {
-    "headline": "Desde que o mundo é o mundo, o homem é obsessivo pelo tempo.",
-    "headlineItalicWord": "homem",
-    "subtitle": "Hoje, o relógio não é só uma instrumento do tempo, é um símbolo de eficiência.",
+    "headline": "Desde que o mundo é o mundo, a humanidade é fascinada pelo tempo.",
+    "headlineItalicWord": "humanidade",
+    "subtitle": "Hoje, o relógio não é só um instrumento do tempo, é um símbolo de eficiência.",
     "scrollLabel": "Rolar para próxima seção"
   },
   "stats": {
-    "tag": "S O B R E   N Ó S",
+    "tag": "SOBRE NÓS",
     "stats": {
       "years": "anos de atuação",
       "solutions": "soluções sob medida",
@@ -31,7 +31,7 @@
     "cta": "Fale com a gente"
   },
   "purpose": {
-    "tag": "S O B R E   N Ó S",
+    "tag": "SOBRE NÓS",
     "title": "Criamos experiências com propósito",
     "description": "Planejamos e executamos cada projeto com visão estratégica, atenção aos detalhes e foco total na experiência. Nosso propósito é transformar ideias em momentos memoráveis, alinhando eficiência, estética e resultados para marcas e pessoas.",
     "differentials": [
@@ -43,8 +43,8 @@
     ]
   },
   "services": {
-    "tag": "S E R V I Ç O S",
-    "title": "Momentos que conectam, experiências que marcam..",
+    "tag": "SERVIÇOS",
+    "title": "Momentos que conectam, experiências que marcam.",
     "description": "Atuamos de forma integrada para planejar, organizar e executar experiências completas, cuidando de cada etapa com atenção, eficiência e sensibilidade. Nossos serviços se adaptam às necessidades de cada cliente, garantindo soluções personalizadas, fluidez operacional e experiências bem conduzidas do início ao fim.",
     "items": [
       {
@@ -86,13 +86,13 @@
     ]
   },
   "dmc": {
-    "tag": "D M C",
+    "tag": "DMC",
     "title": "Destination Management Company",
     "description1": "Especialistas em gestão de destinos e experiências corporativas. Atuamos como parceiro estratégico no Brasil, oferecendo soluções completas para viagens, eventos e programas de incentivo. Com conhecimento local e rede sólida de fornecedores, asseguramos qualidade, segurança e resultados consistentes.",
     "description2": "Transformamos objetivos em experiências memoráveis."
   },
   "contact": {
-    "tag": "C O N T A T O",
+    "tag": "CONTATO",
     "title": "Vamos nos conhecer?",
     "form": {
       "name": "Nome",
@@ -141,8 +141,102 @@
   "aria": {
     "portuguese": "Português",
     "english": "English",
+    "spanish": "Español",
     "instagram": "Instagram",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "legal": {
+    "backToHome": "Voltar ao site",
+    "terms": {
+      "title": "Termos de Uso",
+      "section1": {
+        "title": "1. Aceitação dos Termos",
+        "content": "Ao acessar este site, o usuário concorda com os presentes Termos de Uso."
+      },
+      "section2": {
+        "title": "2. Uso do Site",
+        "content": "O site tem finalidade exclusivamente informativa e de contato comercial. O usuário compromete-se a não utilizar o site para fins ilegais ou que violem a legislação vigente."
+      },
+      "section3": {
+        "title": "3. Formulário de Contato",
+        "content": "As informações fornecidas no formulário devem ser verdadeiras e são de responsabilidade do usuário."
+      },
+      "section4": {
+        "title": "4. Botão de WhatsApp",
+        "content": "Ao clicar no botão de WhatsApp, o usuário será redirecionado para uma plataforma externa, sujeita às políticas de privacidade do próprio WhatsApp."
+      },
+      "section5": {
+        "title": "5. Limitação de Responsabilidade",
+        "content": "O site não se responsabiliza por eventuais falhas técnicas, indisponibilidade temporária ou conteúdos de terceiros."
+      },
+      "section6": {
+        "title": "6. Alterações dos Termos",
+        "content": "Os Termos de Uso podem ser alterados a qualquer momento, sem aviso prévio."
+      }
+    },
+    "privacy": {
+      "title": "Política de Privacidade",
+      "section1": {
+        "title": "1. Informações Gerais",
+        "content": "Esta Política de Privacidade descreve como os dados pessoais dos usuários são coletados, usados e protegidos ao acessar o site www.theclock.com.br, de responsabilidade de THE CLOCK EVENTOS E TURISMO LTDA, CNPJ 28.982.236/0001-90.",
+        "content2": "Ao utilizar este site, o usuário concorda com esta Política."
+      },
+      "section2": {
+        "title": "2. Coleta de Dados",
+        "content": "Coletamos apenas os dados fornecidos voluntariamente pelo usuário por meio do formulário de contato, tais como:",
+        "item1": "Nome",
+        "item2": "E-mail",
+        "item3": "Telefone",
+        "item4": "Mensagem"
+      },
+      "section3": {
+        "title": "3. Finalidade do Uso dos Dados",
+        "content": "Os dados coletados são utilizados exclusivamente para:",
+        "item1": "Responder solicitações enviadas pelo formulário",
+        "item2": "Entrar em contato com o usuário por e-mail ou WhatsApp"
+      },
+      "section4": {
+        "title": "4. Compartilhamento de Dados",
+        "content": "Os dados pessoais não são vendidos ou compartilhados com terceiros, exceto quando necessário para cumprimento de obrigações legais."
+      },
+      "section5": {
+        "title": "5. Armazenamento e Segurança",
+        "content": "Os dados são armazenados de forma segura e apenas pelo tempo necessário para atender às finalidades descritas nesta Política."
+      },
+      "section6": {
+        "title": "6. Direitos do Usuário",
+        "content": "O usuário pode solicitar acesso, correção ou exclusão de seus dados pessoais a qualquer momento, entrando em contato pelo e-mail contato@theclock.com.br."
+      },
+      "section7": {
+        "title": "7. Alterações",
+        "content": "Esta Política pode ser atualizada a qualquer momento, sendo recomendada a revisão periódica."
+      },
+      "section8": {
+        "title": "8. Contato"
+      }
+    },
+    "cookies": {
+      "title": "Política de Cookies",
+      "section1": {
+        "title": "1. O que são Cookies",
+        "content": "Cookies são pequenos arquivos armazenados no navegador do usuário para melhorar a experiência de navegação."
+      },
+      "section2": {
+        "title": "2. Uso de Cookies",
+        "content": "Este site pode utilizar cookies para:",
+        "item1": "Funcionamento básico do site",
+        "item2": "Análise simples de acesso e desempenho",
+        "content2": "Não utilizamos cookies para coletar informações sensíveis."
+      },
+      "section3": {
+        "title": "3. Gerenciamento de Cookies",
+        "content": "O usuário pode, a qualquer momento, desativar os cookies nas configurações do seu navegador."
+      },
+      "section4": {
+        "title": "4. Alterações",
+        "content": "Esta Política de Cookies pode ser atualizada sem aviso prévio."
+      }
+    }
   }
 }

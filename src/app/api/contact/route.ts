@@ -1,8 +1,6 @@
 import { Resend } from 'resend';
 import { NextRequest, NextResponse } from 'next/server';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 interface ContactFormData {
   name: string;
   email: string;
@@ -22,10 +20,15 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Enviar email
+    // A exportação estática não usa o serviço de e-mail do servidor Next.js.
+    const { RESEND_API_KEY, CONTACT_EMAIL } = process.env;
+    if (!RESEND_API_KEY || !CONTACT_EMAIL) {
+      return NextResponse.json({ error: 'Envio de e-mail indisponível' }, { status: 503 });
+    }
+    const resend = new Resend(RESEND_API_KEY);
     const { data, error } = await resend.emails.send({
       from: 'The Clock <onboarding@resend.dev>',
-      to: process.env.CONTACT_EMAIL || 'marcusvmoraes86@gmail.com',
+      to: CONTACT_EMAIL,
       replyTo: email,
       subject: `[The Clock] Nova mensagem de ${name}`,
       html: `

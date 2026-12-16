@@ -70,7 +70,7 @@ export function DMCSection() {
               height={16}
               className="w-4 h-4"
             />
-            <span className="text-[12px] leading-[14.6px] tracking-normal text-neutral-white font-normal">
+            <span className="text-[12px] leading-[14.6px] uppercase tracking-[0.3em] text-neutral-white font-medium">
               {t.dmc.tag}
             </span>
           </motion.div>

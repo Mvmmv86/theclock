@@ -87,7 +87,7 @@ export function Footer() {
             {/* Social Icons */}
             <div className="footer-social">
               <motion.a
-                href="https://instagram.com/theclockbr"
+                href="https://www.instagram.com/theclockturismoeeventos/"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.1 }}
@@ -144,7 +144,7 @@ export function Footer() {
             <p className="footer-copyright">{t.footer.copyright}</p>
             <nav className="footer-legal">
               {legalLinks.map((link) => (
-                <a key={link.href} href={link.href} className="footer-link">
+                <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer" className="footer-link">
                   {link.label}
                 </a>
               ))}
@@ -180,7 +180,7 @@ export function Footer() {
               {/* Social Icons - dentro do nav no mobile */}
               <div className="footer-social">
                 <motion.a
-                  href="https://instagram.com/theclockbr"
+                  href="https://www.instagram.com/theclockturismoeeventos/"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.1 }}
@@ -236,7 +236,7 @@ export function Footer() {
           {/* Frame 64 - Legal + Copyright */}
           <div className="footer-mobile-bottom">
             {legalLinks.map((link) => (
-              <a key={link.href} href={link.href} className="footer-link">
+              <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer" className="footer-link">
                 {link.label}
               </a>
             ))}

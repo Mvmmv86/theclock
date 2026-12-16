@@ -83,7 +83,7 @@ export function ContactSection() {
     setSubmitError(null);
 
     try {
-      const response = await fetch('/api/contact', {
+      const response = await fetch('/api/contact.php', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -228,7 +228,7 @@ export function ContactSection() {
               <div className="flex flex-col gap-2">
                 {/* Email */}
                 <a
-                  href="mailto:orcamentos@theclockeventos.com.br"
+                  href="mailto:contato@theclock.com.br"
                   className="flex items-center gap-2 text-[14px] text-neutral-gray-700 hover:text-primary-purple transition-colors"
                 >
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -240,7 +240,7 @@ export function ContactSection() {
                       strokeLinejoin="round"
                     />
                   </svg>
-                  orcamentos@theclockeventos.com.br
+                  contato@theclock.com.br
                 </a>
 
                 {/* Phone */}
@@ -269,7 +269,7 @@ export function ContactSection() {
                 <div className="flex gap-3">
                   {/* Instagram */}
                   <motion.a
-                    href="https://instagram.com/theclockbr"
+                    href="https://www.instagram.com/theclockturismoeeventos/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-neutral-black hover:text-primary-purple transition-colors"

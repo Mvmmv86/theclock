@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Handle API routes
+RewriteRule ^api/contact$ api/contact.php [L]
+RewriteRule ^api/contact/$ api/contact.php [L]
+
+# Handle SPA routing
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /index.html [L]

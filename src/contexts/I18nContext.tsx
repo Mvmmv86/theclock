@@ -3,8 +3,9 @@
 import { createContext, useContext, useState, useEffect, ReactNode } from "react";
 import ptBR from "@/locales/pt-BR.json";
 import enUS from "@/locales/en-US.json";
+import esES from "@/locales/es-ES.json";
 
-type Language = "pt-BR" | "en-US";
+type Language = "pt-BR" | "en-US" | "es-ES";
 
 type Translations = typeof ptBR;
 
@@ -17,6 +18,7 @@ interface I18nContextType {
 const translations: Record<Language, Translations> = {
   "pt-BR": ptBR,
   "en-US": enUS,
+  "es-ES": esES as Translations,
 };
 
 const I18nContext = createContext<I18nContextType | undefined>(undefined);
@@ -25,7 +27,7 @@ const I18nContext = createContext<I18nContextType | undefined>(undefined);
 function getInitialLanguage(): Language {
   if (typeof window === "undefined") return "pt-BR";
   const saved = localStorage.getItem("language") as Language;
-  return saved === "pt-BR" || saved === "en-US" ? saved : "pt-BR";
+  return saved === "pt-BR" || saved === "en-US" || saved === "es-ES" ? saved : "pt-BR";
 }
 
 export function I18nProvider({ children }: { children: ReactNode }) {

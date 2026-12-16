@@ -188,6 +188,8 @@ body {
 @media (min-width: 1920px) {
   .stats-container {
     max-width: 1440px;
+    padding-left: 0;
+    padding-right: 0;
   }
   .stats-card {
     width: 304px;
@@ -204,6 +206,8 @@ body {
 @media (min-width: 2440px) {
   .stats-container {
     max-width: 1440px;
+    padding-left: 0;
+    padding-right: 0;
   }
   .stats-card {
     width: 550px;
@@ -488,11 +492,10 @@ body {
   flex-shrink: 0;
 }
 
-/* Conteúdo interno do card */
+/* Conteúdo interno do card - hover reveal animation */
 .services-card-content {
   display: flex;
   flex-direction: column;
-  gap: 10px;
   position: relative;
   z-index: 10;
   width: 100%;
